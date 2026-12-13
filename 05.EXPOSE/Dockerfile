@@ -1,6 +1,6 @@
 FROM almalinux:9
-EXPOSE "before install"
+EXPOSE before install
 RUN dnf install nginx -y
-EXPOSE "install installed"
+EXPOSE install installed
 CMD ["nginx", "-g", "daemon off;"]
-EXPOSE "enabled nginx"
+EXPOSE enabled nginx
