@@ -1,6 +1,5 @@
 FROM almalinux:9
-EXPOSE before install
 RUN dnf install nginx -y
-EXPOSE install installed
+EXPOSE 80
 CMD ["nginx", "-g", "daemon off;"]
-EXPOSE enabled nginx
+EXPOSE 80
